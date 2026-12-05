@@ -1,10 +1,12 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]  # 77+: PEP 639 SPDX license field
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "semaje-languages"
 version = "1.0.0"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 description = "Language registry for semaje: 1,693 languages, one canonical code per language, every alias resolved."
 readme = "README.md"
 requires-python = ">=3.10"
